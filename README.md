@@ -2,7 +2,7 @@
 
 # Conception v1 (`landing-de-conception`)
 
-**Responsive landing page for Conception Software, built with Bootstrap 5, HTML5, and CSS3.**
+**A Bootstrap 5 landing page for a fictional tech company I invented. Somehow it still looks decent.**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://conception-v1.vercel.app/)
 [![Bootstrap 5](https://img.shields.io/badge/Bootstrap-5.2-7952B3?style=flat-square&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
@@ -14,28 +14,26 @@
 
 ---
 
-## Overview
+## About
 
-The first version of the **Conception** tech company landing page — a clean, responsive static website crafted with Bootstrap 5, custom CSS, and semantic HTML.
+The v1 landing page for **Conception**, built with Bootstrap 5, plain HTML, and custom CSS.
 
-> Looking for the modern framework-free redesign? Check out [**conception-reboot**](https://github.com/Lott-Campuzano/conception-reboot) ([live demo](https://conception-v2.vercel.app)).
+> Want to see the framework-free glow-up? Check out [**conception-reboot**](https://github.com/Lott-Campuzano/conception-reboot) ([live](https://conception-v2.vercel.app)).
 
-**Live demo:** [conception-v1.vercel.app](https://conception-v1.vercel.app/)
+**Live site:** [conception-v1.vercel.app](https://conception-v1.vercel.app/)
 
-## Project Structure
+## Layout
 
 ```text
 landing-de-conception/
 ├── index.html   # Main landing page
-├── html/        # Secondary pages
-├── css/         # Custom stylesheets
+├── html/        # Extra pages
+├── css/         # Custom styles
 ├── fnt/         # Fonts
-└── img/         # Logos, SVG icons, and illustrations
+└── img/         # Logos, SVGs, and illustrations
 ```
 
-## Running Locally
-
-No build tools required — clone the repository and open `index.html` in your browser:
+## Run it locally
 
 ```bash
 git clone https://github.com/Lott-Campuzano/landing-de-conception.git
