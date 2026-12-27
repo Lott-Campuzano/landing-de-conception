@@ -11,61 +11,98 @@
     <!-- Enlazamos la hoja de estilos de Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        [id] {
+            scroll-margin-top: 88px;
+        }
+
+        .platform-pill {
+            font-size: 0.78rem;
+            font-weight: 500;
+            padding: 0.45rem 0.85rem;
+        }
+
+        .maker-stamp {
+            padding-top: 1.25rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.75rem;
+            letter-spacing: 0.08em;
+            color: rgba(255, 255, 255, 0.52);
+        }
+
+        .maker-stamp a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .maker-stamp a:hover,
+        .maker-stamp a:focus-visible {
+            color: rgba(255, 255, 255, 0.88);
+        }
+    </style>
 </head>
 
-<body class="m-0 p-0">
+<body id="inicio" class="m-0 p-0">
 
     <!-- Header -->
     <header class="header">
-        <!-- Barra de navegacion -->
+        <!-- Barra de navegación -->
         <nav class="navbar navbar-expand-lg bg-white bg-opacity-75 fixed-top shadow-sm">
             <div class="container-fluid">
 
-                <!-- Este es el icono y logo de la pagina -->
-                <a class="navbar-brand d-flex align-items-center" href="index.html">
-                    <img src="/img/1.svg" alt="Logo" width="42" height="42" class="me-2 text-monospace">Conception
+                <!-- Icono y logo de la página -->
+                <a class="navbar-brand d-flex align-items-center" href="#inicio">
+                    <img src="img/1.svg" alt="Logo de Conception" width="42" height="42" class="me-2 text-monospace">Conception
                 </a>
 
                 <!-- Botón hamburguesa para móviles -->
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir navegación">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
                 <!-- Menú colapsable y barra de búsqueda -->
                 <div class="collapse navbar-collapse" id="navbarNav">
-                    <!-- Estas son las opciones de la barra de navegacion -->
+                    <!-- Opciones de la barra de navegación -->
                     <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Solutions</a>
+                            <a class="nav-link" href="#productos">Productos</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Systems</a>
+                            <a class="nav-link" href="#equipo">Equipo</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Productions</a>
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://conception-v2.vercel.app/" target="_blank" rel="noopener noreferrer">Conception v2</a>
                         </li>
                     </ul>
 
-                    <!-- Formulario de inicio de sesion y búsqueda -->
-                    <form class="d-flex flex-column flex-lg-row align-items-center" role="search">
-                        <input class="form-control text-black bg-light bg-opacity-50 me-lg-3 mb-3 mb-lg-0 rounded-pill" type="search"
-                            placeholder="Buscar" aria-label="Search">
-                        <div class="d-flex">
-                            <button class="btn btn-sm btn-transparent me-2" type="submit">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 20 20">
+                    <!-- Formulario de búsqueda rápida -->
+                    <form id="navbar-search-form" class="d-flex flex-column flex-lg-row align-items-center" role="search">
+                        <input id="navbar-search-input" class="form-control text-black bg-light bg-opacity-50 me-lg-3 mb-3 mb-lg-0 rounded-pill" type="search"
+                            placeholder="Buscar sección..." aria-label="Buscar sección en Conception">
+                        <div class="d-flex align-items-center">
+                            <button class="btn btn-sm btn-transparent me-2" type="submit" aria-label="Buscar">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 20 20" aria-hidden="true">
                                     <path fill="currentColor" fill-rule="evenodd"
                                         d="M9 3.5a5.5 5.5 0 1 0 0 11a5.5 5.5 0 0 0 0-11ZM2 9a7 7 0 1 1 12.452 4.391l3.328 3.329a.75.75 0 1 1-1.06 1.06l-3.329-3.328A7 7 0 0 1 2 9Z"
                                         clip-rule="evenodd" />
                                 </svg>
                             </button>
-                            <button class="btn btn-sm btn-transparent" type="button">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 22 22">
+                            <a class="btn btn-sm btn-transparent" href="#equipo" aria-label="Conocer al equipo">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 22 22" aria-hidden="true">
                                     <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
                                         stroke-width="1.5"
                                         d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0a3 3 0 0 1 6 0Z" />
                                 </svg>
-                            </button>
+                            </a>
                         </div>
                     </form>
                 </div>
@@ -80,47 +117,47 @@
             <!-- Botones del carrusel -->
             <div class="carousel-indicators">
                 <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
-                    aria-current="true" aria-label="Slide 1"></button>
+                    aria-current="true" aria-label="Diapositiva 1"></button>
                 <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
-                    aria-label="Slide 2"></button>
+                    aria-label="Diapositiva 2"></button>
                 <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
-                    aria-label="Slide 3"></button>
+                    aria-label="Diapositiva 3"></button>
             </div>
 
             <div class="carousel-inner" style="max-height: 680px;">
 
                 <!-- Panel 1 -->
                 <div class="carousel-item active">
-                    <img src="/img/tyler-raye-J9NaXTGzBrs-unsplash.jpg" class="d-block w-100" alt="Ventura" style="object-fit: cover; min-height: 400px;">
+                    <img src="img/tyler-raye-J9NaXTGzBrs-unsplash.jpg" class="d-block w-100" alt="Ventura" style="object-fit: cover; min-height: 400px;">
                     <div class="container">
                         <div class="carousel-caption font-monospace text-start bg-dark bg-opacity-50 p-3 rounded">
                             <h2 class="fw-bold">Atrévete a explorar con Ventura.</h2>
-                            <p class="d-none d-md-block">Conoce el mundo y genete nueva con Ventura.</p>
-                            <a class="btn btn-warning rounded-pill mt-2" href="#">Conoce Ventura</a>
+                            <p class="d-none d-md-block">Conoce el mundo y gente nueva con Ventura.</p>
+                            <a class="btn btn-warning rounded-pill mt-2" href="#ventura">Conoce Ventura</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Panel 2 -->
                 <div class="carousel-item">
-                    <img src="/img/arian-darvishi-wh-RPfR_3_M-unsplash.jpg" class="d-block w-100" alt="Typeroom" style="object-fit: cover; min-height: 400px;">
+                    <img src="img/arian-darvishi-wh-RPfR_3_M-unsplash.jpg" class="d-block w-100" alt="Typeroom" style="object-fit: cover; min-height: 400px;">
                     <div class="container">
                         <div class="carousel-caption font-monospace text-center bg-dark bg-opacity-50 p-3 rounded">
-                            <h2 class="fw-bold">Programa tus sueños con Typeroom</h2>
-                            <p class="d-none d-md-block">Escribe historias increíbles y compartelas con el mundo.</p>
-                            <a class="btn btn-info rounded-pill mt-2" href="#">Conoce Typeroom</a>
+                            <h2 class="fw-bold">Programa tus sueños con Typeroom.</h2>
+                            <p class="d-none d-md-block">Escribe historias increíbles y compártelas con el mundo.</p>
+                            <a class="btn btn-info rounded-pill mt-2" href="#typeroom">Conoce Typeroom</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Panel 3 -->
                 <div class="carousel-item">
-                    <img src="/img/joshua-hanson-fVYQn7m5G7U-unsplash.jpg" class="d-block w-100" alt="Spatial Loops" style="object-fit: cover; min-height: 400px;">
+                    <img src="img/joshua-hanson-fVYQn7m5G7U-unsplash.jpg" class="d-block w-100" alt="Spatial Studio" style="object-fit: cover; min-height: 400px;">
                     <div class="container">
                         <div class="carousel-caption font-monospace text-end bg-dark bg-opacity-50 p-3 rounded">
-                            <h2 class="fw-bold">Encuentra tu sonido con Spatial Loops.</h2>
-                            <p class="d-none d-md-block">Explora nuevos sonidos y conoce a nuevos productores.</p>
-                            <a class="btn btn-info rounded-pill mt-2" href="#">Conoce Spatial Loops</a>
+                            <h2 class="fw-bold">Encuentra tu sonido con Spatial Studio.</h2>
+                            <p class="d-none d-md-block">Explora nuevos sonidos y colabora con otros productores.</p>
+                            <a class="btn btn-info rounded-pill mt-2" href="#spatial">Conoce Spatial Studio</a>
                         </div>
                     </div>
                 </div>
@@ -137,72 +174,81 @@
             </button>
         </div>
 
-        <!-- Tarjetas -->
-        <div class="container-fluid px-4 py-5">
+        <!-- Tarjetas de productos -->
+        <section id="productos" class="container-fluid px-4 py-5" aria-label="Productos de Conception">
             <hr class="featurette-divider mb-5" />
             <div class="row row-cols-1 row-cols-md-3 g-4 text-center font-monospace">
 
                 <!-- Tarjeta 1 -->
-                <div class="col">
+                <div id="typeroom" class="col">
                     <div class="card h-100 rounded-3 shadow-sm border-0">
                         <div class="card-header py-3 bg-info text-white border-0">
-                            <h4 class="my-0 fw-normal">Typeroom</h4>
+                            <h3 class="h4 my-0 fw-normal">Typeroom</h3>
                         </div>
                         <div class="card-body d-flex flex-column">
-                            <p class="text-start mb-4">El procesador de texto que no sabias que necesitabas.</p>
-                            <div class="mt-auto d-flex flex-wrap justify-content-center gap-2">
-                                <a href="#" class="btn btn-outline-info rounded-pill">Windows</a>
-                                <a href="#" class="btn btn-outline-dark rounded-pill">Mac OS</a>
-                                <a href="#" class="btn btn-outline-warning rounded-pill">Linux</a>
+                            <p class="text-start mb-4">El procesador de texto que no sabías que necesitabas.</p>
+                            <div class="mt-auto">
+                                <div class="d-flex flex-wrap justify-content-center gap-2 mb-3">
+                                    <span class="badge rounded-pill border border-info text-dark bg-light platform-pill">Windows</span>
+                                    <span class="badge rounded-pill border border-dark text-dark bg-light platform-pill">macOS</span>
+                                    <span class="badge rounded-pill border border-warning text-dark bg-light platform-pill">Linux</span>
+                                </div>
+                                <a href="https://conception-v2.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark rounded-pill">En desarrollo · ver Conception v2</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Tarjeta 2 -->
-                <div class="col">
+                <div id="spatial" class="col">
                     <div class="card h-100 rounded-3 shadow-sm border-0">
                         <div class="card-header py-3 bg-warning border-0">
-                            <h4 class="my-0 fw-normal">Spatial Studio</h4>
+                            <h3 class="h4 my-0 fw-normal">Spatial Studio</h3>
                         </div>
                         <div class="card-body d-flex flex-column">
-                            <p class="text-start mb-4">El DAW de proxima generación que los productores musicales necesitan.</p>
-                            <div class="mt-auto d-flex flex-wrap justify-content-center gap-2">
-                                <a href="#" class="btn btn-outline-info rounded-pill">Windows</a>
-                                <a href="#" class="btn btn-outline-dark rounded-pill">Mac OS</a>
-                                <a href="#" class="btn btn-outline-warning rounded-pill">Linux</a>
+                            <p class="text-start mb-4">Estación de audio ligera para componer, grabar y mezclar sin distracciones.</p>
+                            <div class="mt-auto">
+                                <div class="d-flex flex-wrap justify-content-center gap-2 mb-3">
+                                    <span class="badge rounded-pill border border-info text-dark bg-light platform-pill">Windows</span>
+                                    <span class="badge rounded-pill border border-dark text-dark bg-light platform-pill">macOS</span>
+                                    <span class="badge rounded-pill border border-warning text-dark bg-light platform-pill">Linux</span>
+                                </div>
+                                <a href="https://conception-v2.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark rounded-pill">En desarrollo · ver Conception v2</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Tarjeta 3 -->
-                <div class="col">
+                <div id="ventura" class="col">
                     <div class="card h-100 rounded-3 shadow-sm border-0">
                         <div class="card-header py-3 bg-primary text-white border-0">
-                            <h4 class="my-0 fw-normal">Ventura</h4>
+                            <h3 class="h4 my-0 fw-normal">Ventura</h3>
                         </div>
                         <div class="card-body d-flex flex-column">
                             <p class="text-start mb-4">Una aplicación para explorar el mundo de forma divertida.</p>
-                            <div class="mt-auto d-flex flex-wrap justify-content-center gap-2">
-                                <a href="#" class="btn btn-outline-success rounded-pill">Android</a>
-                                <a href="#" class="btn btn-outline-dark rounded-pill">iOS</a>
-                                <a href="#" class="btn btn-outline-danger rounded-pill">Harmony OS</a>
+                            <div class="mt-auto">
+                                <div class="d-flex flex-wrap justify-content-center gap-2 mb-3">
+                                    <span class="badge rounded-pill border border-success text-success bg-light platform-pill">Android</span>
+                                    <span class="badge rounded-pill border border-dark text-dark bg-light platform-pill">iOS</span>
+                                    <span class="badge rounded-pill border border-danger text-danger bg-light platform-pill">HarmonyOS</span>
+                                </div>
+                                <a href="https://conception-v2.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-dark rounded-pill">En desarrollo · ver Conception v2</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
 
         <!-- Integrantes -->
-        <div class="container marketing font-monospace">
+        <section id="equipo" class="container marketing font-monospace" aria-label="Integrantes de Conception">
 
             <!-- Argelia -->
             <hr class="featurette-divider my-5" />
-            <div class="row featurette align-items-center">
+            <div id="equipo-titi" class="row featurette align-items-center">
                 <div class="col-md-5 mb-4 mb-md-0">
-                    <img src="/img/Argelia.jpg" alt="Titi" class="img-fluid rounded-4 shadow" />
+                    <img src="img/Argelia.jpg" alt="Titi" class="img-fluid rounded-4 shadow" />
                 </div>
                 <div class="col-md-7">
                     <h2 class="featurette-heading fw-normal lh-1 mb-3">Titi</h2>
@@ -212,7 +258,7 @@
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
                             <h5 class="fw-bold text-info">Áreas</h5>
                             <ul class="nav flex-column">
-                                <li class="nav-item">Mercadotecnía</li>
+                                <li class="nav-item">Mercadotecnia</li>
                                 <li class="nav-item">Edición</li>
                                 <li class="nav-item">Publicidad</li>
                             </ul>
@@ -221,12 +267,12 @@
                             <h5 class="fw-bold text-info">Certificaciones</h5>
                             <ul class="nav flex-column">
                                 <li class="nav-item">Office 365 en el trabajo</li>
-                                <li class="nav-item">Expresate, taller de publicidad</li>
-                                <li class="nav-item">Youtube Essentials</li>
+                                <li class="nav-item">Exprésate, taller de publicidad</li>
+                                <li class="nav-item">YouTube Essentials</li>
                             </ul>
                         </div>
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
-                            <h5 class="fw-bold text-info">Lenguajes</h5>
+                            <h5 class="fw-bold text-info">Idiomas</h5>
                             <ul class="nav flex-column">
                                 <li class="nav-item">Español</li>
                                 <li class="nav-item">Inglés</li>
@@ -237,7 +283,7 @@
                             <ul class="nav flex-column">
                                 <li class="nav-item">Comunicación efectiva</li>
                                 <li class="nav-item">Trabajo en equipo</li>
-                                <li class="nav-item">Líderazgo</li>
+                                <li class="nav-item">Liderazgo</li>
                             </ul>
                         </div>
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
@@ -251,19 +297,18 @@
                     </div>
 
                     <div class="d-flex flex-wrap gap-2 mt-4 justify-content-center justify-content-md-end">
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi historia</a>
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi trayectoria</a>
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi portafolio</a>
+                        <a href="#productos" class="btn btn-outline-dark rounded-pill">Ver proyectos</a>
+                        <a href="#contacto" class="btn btn-outline-dark rounded-pill">Contactar al equipo</a>
                     </div>
                 </div>
             </div>
 
             <!-- Areli -->
             <hr class="featurette-divider my-5" />
-            <div class="row featurette align-items-center">
+            <div id="equipo-yoss" class="row featurette align-items-center">
                 <!-- Se invierte el orden en escritorio para diseño en zigzag -->
                 <div class="col-md-5 order-md-2 mb-4 mb-md-0">
-                    <img src="/img/Areli.jpg" alt="YOSS" class="img-fluid rounded-4 shadow" />
+                    <img src="img/Areli.jpg" alt="YOSS" class="img-fluid rounded-4 shadow" />
                 </div>
                 <div class="col-md-7 order-md-1">
                     <h2 class="featurette-heading fw-normal lh-1 mb-3">YOSS</h2>
@@ -294,7 +339,7 @@
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
                             <h5 class="fw-bold text-warning">Frameworks</h5>
                             <ul class="nav flex-column">
-                                <li class="nav-item">Springboot</li>
+                                <li class="nav-item">Spring Boot</li>
                                 <li class="nav-item">.NET</li>
                             </ul>
                         </div>
@@ -315,22 +360,21 @@
                     </div>
 
                     <div class="d-flex flex-wrap gap-2 mt-4 justify-content-center justify-content-md-start">
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi historia</a>
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi trayectoria</a>
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi portafolio</a>
+                        <a href="#productos" class="btn btn-outline-dark rounded-pill">Ver proyectos</a>
+                        <a href="#contacto" class="btn btn-outline-dark rounded-pill">Contactar al equipo</a>
                     </div>
                 </div>
             </div>
 
             <!-- David -->
             <hr class="featurette-divider my-5" />
-            <div class="row featurette align-items-center">
+            <div id="equipo-profe" class="row featurette align-items-center">
                 <div class="col-md-5 mb-4 mb-md-0">
-                    <img src="/img/Isac.jpg" alt="El profe" class="img-fluid rounded-4 shadow" />
+                    <img src="img/Isac.jpg" alt="El profe" class="img-fluid rounded-4 shadow" />
                 </div>
                 <div class="col-md-7">
                     <h2 class="featurette-heading fw-normal lh-1 mb-3">El profe</h2>
-                    <p class="lead">Curioso y candido, esas serían las palabras que mejor me definen.</p>
+                    <p class="lead">Curioso y cándido, esas serían las palabras que mejor me definen.</p>
 
                     <div class="row mt-4 text-start">
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
@@ -378,18 +422,17 @@
                     </div>
 
                     <div class="d-flex flex-wrap gap-2 mt-4 justify-content-center justify-content-md-end">
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi historia</a>
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi trayectoria</a>
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi portafolio</a>
+                        <a href="#productos" class="btn btn-outline-dark rounded-pill">Ver proyectos</a>
+                        <a href="#contacto" class="btn btn-outline-dark rounded-pill">Contactar al equipo</a>
                     </div>
                 </div>
             </div>
 
             <!-- Isaac -->
             <hr class="featurette-divider my-5" />
-            <div class="row featurette align-items-center">
+            <div id="equipo-isa" class="row featurette align-items-center">
                 <div class="col-md-5 order-md-2 mb-4 mb-md-0">
-                    <img src="/img/David.jpg" alt="Isa" class="img-fluid rounded-4 shadow" />
+                    <img src="img/David.jpg" alt="Isa" class="img-fluid rounded-4 shadow" />
                 </div>
                 <div class="col-md-7 order-md-1">
                     <h2 class="featurette-heading fw-normal lh-1 mb-3">Isa</h2>
@@ -399,7 +442,7 @@
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
                             <h5 class="fw-bold text-success">Áreas</h5>
                             <ul class="nav flex-column">
-                                <li class="nav-item">Soporte tecnico</li>
+                                <li class="nav-item">Soporte técnico</li>
                                 <li class="nav-item">Redes</li>
                             </ul>
                         </div>
@@ -421,7 +464,7 @@
                             <h5 class="fw-bold text-success">Frameworks</h5>
                             <ul class="nav flex-column">
                                 <li class="nav-item">.NET</li>
-                                <li class="nav-item">Springboot</li>
+                                <li class="nav-item">Spring Boot</li>
                             </ul>
                         </div>
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
@@ -441,22 +484,21 @@
                     </div>
 
                     <div class="d-flex flex-wrap gap-2 mt-4 justify-content-center justify-content-md-start">
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi historia</a>
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi trayectoria</a>
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi portafolio</a>
+                        <a href="#productos" class="btn btn-outline-dark rounded-pill">Ver proyectos</a>
+                        <a href="#contacto" class="btn btn-outline-dark rounded-pill">Contactar al equipo</a>
                     </div>
                 </div>
             </div>
 
             <!-- Lott -->
             <hr class="featurette-divider my-5" />
-            <div class="row featurette align-items-center">
+            <div id="equipo-geeker" class="row featurette align-items-center">
                 <div class="col-md-5 mb-4 mb-md-0">
-                    <img src="/img/Lott.jpg" alt="Geeker" class="img-fluid rounded-4 shadow" />
+                    <img src="img/Lott.jpg" alt="Geeker" class="img-fluid rounded-4 shadow" />
                 </div>
                 <div class="col-md-7">
                     <h2 class="featurette-heading fw-normal lh-1 mb-3">Geeker</h2>
-                    <p class="lead">Me encanta probar nuevas herramientas y experiemntar con ellas.</p>
+                    <p class="lead">Me encanta probar nuevas herramientas y experimentar con ellas.</p>
 
                     <div class="row mt-4 text-start">
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
@@ -469,14 +511,14 @@
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
                             <h5 class="fw-bold text-danger">Certificaciones</h5>
                             <ul class="nav flex-column">
-                                <li class="nav-item">Angular certification</li>
+                                <li class="nav-item">Certificación en Angular</li>
                                 <li class="nav-item">Desarrollador de aplicaciones en la nube</li>
                             </ul>
                         </div>
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
                             <h5 class="fw-bold text-danger">Lenguajes</h5>
                             <ul class="nav flex-column">
-                                <li class="nav-item">Javascript</li>
+                                <li class="nav-item">JavaScript</li>
                                 <li class="nav-item">Python</li>
                             </ul>
                         </div>
@@ -484,13 +526,13 @@
                             <h5 class="fw-bold text-danger">Frameworks</h5>
                             <ul class="nav flex-column">
                                 <li class="nav-item">Angular</li>
-                                <li class="nav-item">NextJS</li>
+                                <li class="nav-item">Next.js</li>
                             </ul>
                         </div>
                         <div class="col-6 col-sm-4 col-lg-4 mb-3">
                             <h5 class="fw-bold text-danger">Habilidades</h5>
                             <ul class="nav flex-column">
-                                <li class="nav-item">Líderazgo</li>
+                                <li class="nav-item">Liderazgo</li>
                                 <li class="nav-item">Resolución de problemas</li>
                             </ul>
                         </div>
@@ -504,30 +546,31 @@
                     </div>
 
                     <div class="d-flex flex-wrap gap-2 mt-4 justify-content-center justify-content-md-end">
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi historia</a>
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi trayectoria</a>
-                        <a href="#" class="btn btn-outline-dark rounded-pill">Mi portafolio</a>
+                        <a href="https://lott-campuzano.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark rounded-pill">Mi portafolio</a>
+                        <a href="https://github.com/Lott-Campuzano" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark rounded-pill">GitHub</a>
+                        <a href="https://conception-v2.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark rounded-pill">Conception v2</a>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
     </main>
 
     <!-- Footer -->
-    <footer class="footer mt-auto py-5 text-bg-dark border-top mt-5">
+    <footer id="contacto" class="footer mt-auto py-5 text-bg-dark border-top mt-5">
         <div class="container">
 
             <!-- Registro al newsletter -->
             <div class="row mb-5 font-monospace justify-content-center text-center">
                 <div class="col-md-8 col-lg-6">
-                    <form>
+                    <form id="newsletter-form">
                         <h5 class="fw-bold text-warning">Únete a nuestro newsletter.</h5>
-                        <p>Recibe cada semana noticias sobre nuestros productos y servicios.</p>
+                        <p>Recibe noticias sobre nuestros productos, pruebas y lanzamientos.</p>
                         <div class="d-flex flex-column flex-sm-row gap-2">
                             <label for="newsletter1" class="visually-hidden">Correo electrónico</label>
-                            <input id="newsletter1" type="email" class="form-control rounded-pill" placeholder="Tu correo electrónico">
+                            <input id="newsletter1" name="email" type="email" class="form-control rounded-pill" placeholder="Tu correo electrónico" autocomplete="email" required>
                             <button class="btn btn-warning rounded-pill" type="submit">Unirme</button>
                         </div>
+                        <p id="newsletter-feedback" class="small text-warning mt-3 mb-0" role="status" aria-live="polite" hidden></p>
                     </form>
                 </div>
             </div>
@@ -535,14 +578,14 @@
             <!-- Secciones de enlaces (Grid responsive) -->
             <hr class="featurette-divider border-secondary mb-4" />
             <div class="row font-monospace text-center text-md-start">
-                
-                <!-- Herramientas para la educacion -->
+
+                <!-- Herramientas para la educación -->
                 <div class="col-6 col-sm-4 col-md-2 mb-4">
                     <h5 class="text-white">Educación</h5>
                     <ul class="nav flex-column">
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Conception Community</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Conception Originals</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Proyectos de la comunidad</a></li>
+                        <li class="nav-item mb-2"><a href="#equipo" class="nav-link p-0 text-muted">Conception Community</a></li>
+                        <li class="nav-item mb-2"><a href="#productos" class="nav-link p-0 text-muted">Conception Originals</a></li>
+                        <li class="nav-item mb-2"><a href="https://github.com/Lott-Campuzano" target="_blank" rel="noopener noreferrer" class="nav-link p-0 text-muted">Proyectos en GitHub</a></li>
                     </ul>
                 </div>
 
@@ -550,9 +593,9 @@
                 <div class="col-6 col-sm-4 col-md-2 mb-4">
                     <h5 class="text-white">Creatividad</h5>
                     <ul class="nav flex-column">
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Conception Originals</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Conception Productions</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Proyectos de la comunidad</a></li>
+                        <li class="nav-item mb-2"><a href="#productos" class="nav-link p-0 text-muted">Conception Originals</a></li>
+                        <li class="nav-item mb-2"><a href="#spatial" class="nav-link p-0 text-muted">Spatial Studio</a></li>
+                        <li class="nav-item mb-2"><a href="https://conception-v2.vercel.app/" target="_blank" rel="noopener noreferrer" class="nav-link p-0 text-muted">Conception v2</a></li>
                     </ul>
                 </div>
 
@@ -560,19 +603,19 @@
                 <div class="col-6 col-sm-4 col-md-2 mb-4">
                     <h5 class="text-white">Empresas</h5>
                     <ul class="nav flex-column">
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Conception y tu</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Corazón azul</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Conception Labs</a></li>
+                        <li class="nav-item mb-2"><a href="#contacto" class="nav-link p-0 text-muted">Conception y tú</a></li>
+                        <li class="nav-item mb-2"><a href="#equipo" class="nav-link p-0 text-muted">Corazón azul</a></li>
+                        <li class="nav-item mb-2"><a href="https://conception-v2.vercel.app/" target="_blank" rel="noopener noreferrer" class="nav-link p-0 text-muted">Conception Labs</a></li>
                     </ul>
                 </div>
 
-                <!-- Nuestra informacion -->
+                <!-- Nuestra información -->
                 <div class="col-6 col-sm-4 col-md-2 mb-4">
                     <h5 class="text-white">Nosotros</h5>
                     <ul class="nav flex-column">
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Historia</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Misión</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Contacto</a></li>
+                        <li class="nav-item mb-2"><a href="#inicio" class="nav-link p-0 text-muted">Inicio</a></li>
+                        <li class="nav-item mb-2"><a href="#equipo" class="nav-link p-0 text-muted">Equipo</a></li>
+                        <li class="nav-item mb-2"><a href="#contacto" class="nav-link p-0 text-muted">Contacto</a></li>
                     </ul>
                 </div>
 
@@ -580,9 +623,9 @@
                 <div class="col-6 col-sm-4 col-md-2 mb-4">
                     <h5 class="text-white">Programación</h5>
                     <ul class="nav flex-column">
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Conception Labs</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Conception Rewind</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Conception Spotlight</a></li>
+                        <li class="nav-item mb-2"><a href="https://conception-v2.vercel.app/" target="_blank" rel="noopener noreferrer" class="nav-link p-0 text-muted">Conception v2</a></li>
+                        <li class="nav-item mb-2"><a href="https://github.com/Lott-Campuzano" target="_blank" rel="noopener noreferrer" class="nav-link p-0 text-muted">Código abierto</a></li>
+                        <li class="nav-item mb-2"><a href="https://lott-campuzano.vercel.app/" target="_blank" rel="noopener noreferrer" class="nav-link p-0 text-muted">Portafolio</a></li>
                     </ul>
                 </div>
 
@@ -590,32 +633,32 @@
                 <div class="col-6 col-sm-4 col-md-2 mb-4">
                     <h5 class="text-white">Utilidades</h5>
                     <ul class="nav flex-column">
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Typeroom</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Ventura</a></li>
-                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-muted">Spatial Loops</a></li>
+                        <li class="nav-item mb-2"><a href="#typeroom" class="nav-link p-0 text-muted">Typeroom</a></li>
+                        <li class="nav-item mb-2"><a href="#ventura" class="nav-link p-0 text-muted">Ventura</a></li>
+                        <li class="nav-item mb-2"><a href="#spatial" class="nav-link p-0 text-muted">Spatial Studio</a></li>
                     </ul>
                 </div>
             </div>
 
             <!-- Final del footer -->
             <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center py-4 mt-4 border-top border-secondary font-monospace">
-                <p class="mb-3 mb-sm-0 text-muted">&copy; 2024 Comunidad de Conception.</p>
-                <ul class="list-unstyled d-flex mb-0">
-                    <li class="ms-3"><a class="link-light" href="#">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 48 48">
-                            <path fill="#00000" d="M42,37c0,2.762-2.238,5-5,5H11c-2.761,0-5-2.238-5-5V11c0-2.762,2.239-5,5-5h26c2.762,0,5,2.238,5,5V37z"></path>
-                            <path fill="#FFF" d="M34.368,25H31v13h-5V25h-3v-4h3v-2.41c0.002-3.508,1.459-5.59,5.592-5.59H35v4h-2.287C31.104,17,31,17.6,31,18.723V21h4L34.368,25z"></path>
-                        </svg>
-                    </a></li>
-                    <li class="ms-3"><a class="link-light" href="#">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 48 48">
-                            <path fill="#000000" fill-rule="evenodd" d="M38,42H10c-2.209,0-4-1.791-4-4V10c0-2.209,1.791-4,4-4h28 c2.209,0,4,1.791,4,4v28C42,40.209,40.209,42,38,42z" clip-rule="evenodd"></path>
-                            <path fill="#fff" d="M34.257,34h-6.437L13.829,14h6.437L34.257,34z M28.587,32.304h2.563L19.499,15.696h-2.563 L28.587,32.304z"></path>
-                            <polygon fill="#fff" points="15.866,34 23.069,25.656 22.127,24.407 13.823,34"></polygon>
-                            <polygon fill="#fff" points="24.45,21.721 25.355,23.01 33.136,14 31.136,14"></polygon>
-                        </svg>
-                    </a></li>
+                <p class="mb-3 mb-sm-0 text-muted">&copy; 2026 Comunidad de Conception.</p>
+                <ul class="list-unstyled d-flex align-items-center gap-3 mb-0">
+                    <li>
+                        <a class="link-light text-decoration-none small" href="https://conception-v2.vercel.app/" target="_blank" rel="noopener noreferrer">Conception v2 &nearr;</a>
+                    </li>
+                    <li>
+                        <a class="link-light" href="https://github.com/Lott-Campuzano" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Lott Campuzano">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                            </svg>
+                        </a>
+                    </li>
                 </ul>
+            </div>
+
+            <div class="maker-stamp font-monospace text-center">
+                <p class="mb-0">Hecho con &lt;3 por <a href="https://lott-campuzano.vercel.app/" target="_blank" rel="noopener noreferrer">Lott Campuzano</a></p>
             </div>
         </div>
     </footer>
@@ -624,6 +667,56 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
         crossorigin="anonymous"></script>
+    <script>
+        (function () {
+            var newsletterForm = document.getElementById('newsletter-form');
+            var newsletterInput = document.getElementById('newsletter1');
+            var newsletterFeedback = document.getElementById('newsletter-feedback');
+
+            if (newsletterForm && newsletterInput && newsletterFeedback) {
+                newsletterForm.addEventListener('submit', function (event) {
+                    event.preventDefault();
+                    var correo = newsletterInput.value.trim();
+                    if (!correo) return;
+                    newsletterFeedback.textContent =
+                        'Registro recibido para ' + correo + '. Esta versión de archivo no envía correos; sigue los avances en Conception v2.';
+                    newsletterFeedback.hidden = false;
+                    newsletterForm.reset();
+                });
+            }
+
+            var searchForm = document.getElementById('navbar-search-form');
+            var searchInput = document.getElementById('navbar-search-input');
+            var sectionMap = [
+                { keys: ['typeroom', 'texto', 'escribir'], target: '#typeroom' },
+                { keys: ['spatial', 'daw', 'audio', 'sonido', 'loops'], target: '#spatial' },
+                { keys: ['ventura', 'explorar', 'android', 'ios'], target: '#ventura' },
+                { keys: ['producto', 'productos', 'app', 'software'], target: '#productos' },
+                { keys: ['titi', 'argelia', 'mercadotecnia'], target: '#equipo-titi' },
+                { keys: ['yoss', 'areli', 'ciberseguridad'], target: '#equipo-yoss' },
+                { keys: ['profe', 'david', 'laravel'], target: '#equipo-profe' },
+                { keys: ['isa', 'isaac', 'soporte'], target: '#equipo-isa' },
+                { keys: ['geeker', 'lott', 'angular', 'frontend'], target: '#equipo-geeker' },
+                { keys: ['equipo', 'integrantes', 'nosotros'], target: '#equipo' },
+                { keys: ['contacto', 'newsletter', 'correo'], target: '#contacto' }
+            ];
+
+            if (searchForm && searchInput) {
+                searchForm.addEventListener('submit', function (event) {
+                    event.preventDefault();
+                    var q = searchInput.value.trim().toLowerCase();
+                    if (!q) return;
+                    var hit = sectionMap.find(function (entry) {
+                        return entry.keys.some(function (k) {
+                            return q.indexOf(k) !== -1 || k.indexOf(q) !== -1;
+                        });
+                    });
+                    var dest = document.querySelector(hit ? hit.target : '#productos');
+                    if (dest) dest.scrollIntoView({ behavior: 'smooth' });
+                });
+            }
+        })();
+    </script>
 
 </body>
 </html>
