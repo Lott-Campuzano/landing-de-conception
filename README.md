@@ -1,97 +1,46 @@
-# Conception v1.0 (Landing Page)
+<div align="center">
 
-[English](#english) · [Español](#español) · [Live Site](https://conception-v1.vercel.app/)
+# Conception v1 (`landing-de-conception`)
 
----
+**A Bootstrap 5 landing page for a fictional tech company I invented. Somehow it still looks decent.**
 
-<a id="english"></a>
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://conception-v1.vercel.app/)
+[![Bootstrap 5](https://img.shields.io/badge/Bootstrap-5.2-7952B3?style=flat-square&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![License](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE)
 
-## English
-
-The original **Conception v1.0** landing page (`Comunidad de Conception` / Conception Software)—predecessor to [`conception-reboot`](https://github.com/Lott-Campuzano/conception-reboot).
-
-Static site built with **HTML** and **Bootstrap 5.2.3** (loaded via CDN), with no build tools or JavaScript frameworks.
-
-**Live site:** <https://conception-v1.vercel.app/>
-
-### What's on the page
-
-- **Fixed responsive navbar:** Conception logo, links (`Solutions`, `Systems`, `Productions`), search bar, and account icon.
-- **Hero fade carousel:** 3 slides introducing Conception's concept products — **Ventura**, **Typeroom**, and **Spatial Loops**.
-- **Product cards:**
-  - **Typeroom** — word processor (Windows, Mac OS, Linux).
-  - **Spatial Studio** — next-generation DAW for music producers (Windows, Mac OS, Linux).
-  - **Ventura** — app for exploring the world (Android, iOS, Harmony OS).
-- **Team featurettes:** alternating two-column profiles for the 5 community members (**Titi**, **YOSS**, **El profe**, **Isa**, and **Geeker**), showing their focus areas, certifications, languages, frameworks, skills, and values.
-- **Dark footer:** newsletter sign-up form, 6 navigation columns (*Educación*, *Creatividad*, *Empresas*, *Nosotros*, *Programación*, *Utilidades*), copyright notice, and social links.
-
-### Project structure
-
-```text
-index.html        → full landing page (Bootstrap 5.2.3)
-css/fuentes.css   → custom JetBrains Mono helper class (.jmb)
-fnt/              → bundled Fira Code, Fira Mono, and JetBrains Mono fonts (SIL OFL)
-img/              → SVG logos, GIMP source (Logo.xcf), Unsplash hero photos, and team portraits
-html/             → reserved directory for subpages
-```
-
-### Running locally
-
-Because `index.html` references images from the root path (`/img/...`), serve the repo from a local static server rather than opening it via `file://`:
-
-```sh
-python3 -m http.server 8000
-```
-
-Then open <http://localhost:8000>.
-
-### Credits
-
-© 2024 **Comunidad de Conception** · [Lott Campuzano](https://github.com/Lott-Campuzano).
+</div>
 
 ---
 
-<a id="español"></a>
+## About
 
-## Español
+The v1 landing page for **Conception**, built with Bootstrap 5, plain HTML, and custom CSS.
 
-Landing page original de **Conception v1.0** (`Comunidad de Conception` / Conception Software) — antecesora de [`conception-reboot`](https://github.com/Lott-Campuzano/conception-reboot).
+> Want to see the framework-free glow-up? Check out [**conception-reboot**](https://github.com/Lott-Campuzano/conception-reboot) ([live](https://conception-v2.vercel.app)).
 
-Sitio estático hecho con **HTML** y **Bootstrap 5.2.3** (por CDN), sin herramientas de compilación ni frameworks de JavaScript.
+**Live site:** [conception-v1.vercel.app](https://conception-v1.vercel.app/)
 
-**Sitio en vivo:** <https://conception-v1.vercel.app/>
-
-### Qué incluye la página
-
-- **Barra de navegación fija y adaptable:** logotipo de Conception, enlaces (`Solutions`, `Systems`, `Productions`), buscador e icono de cuenta.
-- **Carrusel principal con transición fade:** 3 diapositivas presentando los proyectos concepto de Conception — **Ventura**, **Typeroom** y **Spatial Loops**.
-- **Tarjetas de productos:**
-  - **Typeroom** — procesador de texto (Windows, Mac OS, Linux).
-  - **Spatial Studio** — DAW de próxima generación para productores musicales (Windows, Mac OS, Linux).
-  - **Ventura** — aplicación para explorar el mundo (Android, iOS, Harmony OS).
-- **Sección de integrantes:** perfiles en diseño zigzag para los 5 miembros de la comunidad (**Titi**, **YOSS**, **El profe**, **Isa** y **Geeker**), con sus áreas, certificaciones, lenguajes, frameworks, habilidades y valores.
-- **Footer oscuro:** registro al newsletter, 6 columnas de enlaces (*Educación*, *Creatividad*, *Empresas*, *Nosotros*, *Programación*, *Utilidades*), aviso de derechos y redes sociales.
-
-### Estructura del proyecto
+## Layout
 
 ```text
-index.html        → landing page completa (Bootstrap 5.2.3)
-css/fuentes.css   → clase auxiliar para JetBrains Mono (.jmb)
-fnt/              → tipografías incluidas: Fira Code, Fira Mono y JetBrains Mono (SIL OFL)
-img/              → logotipos SVG, archivo fuente (Logo.xcf), fotos de portada de Unsplash y fotos del equipo
-html/             → carpeta reservada para subpáginas
+landing-de-conception/
+├── index.html   # Main landing page
+├── html/        # Extra pages
+├── css/         # Custom styles
+├── fnt/         # Fonts
+└── img/         # Logos, SVGs, and illustrations
 ```
 
-### Cómo verlo en local
+## Run it locally
 
-Como `index.html` enlaza las imágenes desde la raíz (`/img/...`), conviene servir el repositorio con un servidor estático local en lugar de abrir el archivo directamente por `file://`:
-
-```sh
-python3 -m http.server 8000
+```bash
+git clone https://github.com/Lott-Campuzano/landing-de-conception.git
+cd landing-de-conception
+python3 -m http.server 8080
 ```
 
-Después abre <http://localhost:8000>.
+## License
 
-### Créditos
-
-© 2024 **Comunidad de Conception** · [Lott Campuzano](https://github.com/Lott-Campuzano).
+MIT © 2026 [Lott Campuzano](https://github.com/Lott-Campuzano)
